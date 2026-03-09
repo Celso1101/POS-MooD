@@ -1,0 +1,5 @@
+{
+  "name": "Bar POS Modular",
+  "description": "Sistema de punto de venta modular para bares con gestión de inventario, mesas y pedidos de clientes.",
+  "requestFramePermissions": []
+}
